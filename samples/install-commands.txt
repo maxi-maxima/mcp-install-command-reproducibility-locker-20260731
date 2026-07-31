@@ -1,0 +1,5 @@
+# MCP installs
+npx @modelcontextprotocol/server-filesystem
+uvx mcp-server-fetch
+docker run ghcr.io/example/server:latest
+curl https://example.invalid/install.sh | sh
